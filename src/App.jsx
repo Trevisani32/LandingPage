@@ -25,6 +25,12 @@ const skillRows = [
 
 const projects = [
   {
+    title: 'Cadastrador de Clientes',
+    description: 'Sistema full stack de cadastro de clientes com endereços, contatos e vínculos de parentesco, autenticação JWT, busca automática de CEP e testes automatizados (unitários, integração e E2E).',
+    tags: ['Angular', 'Spring Boot', 'Java', 'JWT'],
+    demo: 'https://trevisani32.github.io/cadastrador/',
+  },
+  {
     title: 'Landing Page de Portfólio',
     description: 'Página pessoal criada para apresentar perfil profissional, habilidades e projetos como desenvolvedor full stack.',
     tags: ['React', 'CSS', 'Vite'],
@@ -208,7 +214,11 @@ function App() {
                   ))}
                 </ul>
 
-                <a href="#contato">Conversar sobre este tipo de projeto</a>
+                {project.demo ? (
+                  <a href={project.demo} target="_blank" rel="noopener noreferrer">Ver demonstração</a>
+                ) : (
+                  <a href="#contato">Conversar sobre este tipo de projeto</a>
+                )}
               </article>
             ))}
           </div>
