@@ -29,7 +29,6 @@ const projects = [
     description: 'Sistema full stack para organizar clientes, serviços, agenda, calendário e relatórios financeiros de um negócio de beleza.',
     tags: ['Angular', 'Spring Boot', 'Java', 'H2'],
     demo: 'https://trevisani32.github.io/agendador/',
-    icon: 'agendador',
   },
   {
     title: 'Cadastrador de Clientes',
@@ -211,14 +210,6 @@ function App() {
             {projects.map((project) => (
               <article className="project-card" key={project.title}>
                 <div>
-                  {project.icon === 'agendador' && (
-                    <span className="project-icon" aria-label="Ícone do Agendador">
-                      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                        <path d="M5 18h8l6-8-3-3-7 8H5v3Z" />
-                        <path d="m13 18 3 3m0-14 3-3" />
-                      </svg>
-                    </span>
-                  )}
                   <h3>{project.title}</h3>
                   <p>{project.description}</p>
                 </div>
