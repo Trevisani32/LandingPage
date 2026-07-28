@@ -6,6 +6,8 @@
   --color-primary: #2dd4bf;
   --color-primary-dark: #0f766e;
   --color-border: #2a2f3a;
+  /* Altura do cabeçalho fixo — usada para compensar a rolagem até as âncoras */
+  --header-height: 72px;
 
   font-family: Arial, Helvetica, sans-serif;
   color: var(--color-text);
@@ -18,6 +20,14 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: var(--header-height);
+}
+
+@media (max-width: 640px) {
+  :root {
+    /* O menu quebra em duas linhas nessa largura e o cabeçalho fica mais alto */
+    --header-height: 128px;
+  }
 }
 
 body {
