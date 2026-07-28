@@ -38,8 +38,10 @@ const projects = [
   },
   {
     title: 'Gerenciador de Tarefas',
-    description: 'Quadro kanban estilo Trello com quadros, colunas, cartões, etiquetas, checklists e drag-and-drop, com autenticação JWT e testes automatizados.',
+    description:
+      'Quadro kanban de time, estilo Trello: cartões com etiquetas, checklists e prazos, drag-and-drop que funciona no toque, calendário, tabela e dashboard. Multiusuário com papéis de dono, editor e leitor, autenticação JWT e testes nas três camadas.',
     tags: ['React', 'Node.js', 'TypeScript', 'SQLite'],
+    demo: 'https://trevisani32.github.io/gerenciador-tarefas/',
   },
   {
     title: 'Landing Page de Portfólio',
