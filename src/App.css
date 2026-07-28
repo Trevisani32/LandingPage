@@ -484,6 +484,12 @@
   backdrop-filter: blur(10px);
 }
 
+.contact-actions {
+  display: flex;
+  flex-shrink: 0;
+  gap: 12px;
+}
+
 .contact-card p {
   max-width: 560px;
   margin: 0;
@@ -560,8 +566,13 @@
 
   .hero-buttons,
   .hero-buttons .btn,
+  .contact-actions,
   .contact-card .btn {
     width: 100%;
+  }
+
+  .contact-actions {
+    flex-direction: column;
   }
 
   .stats-grid {

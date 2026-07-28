@@ -2,20 +2,20 @@ import './App.css'
 import heroImage from './assets/hero-programming.png'
 
 const skills = [
-  { name: 'JavaScript', category: 'Linguagem', description: 'Linguagem usada para criar interacoes, regras no frontend e comportamentos dinamicos em paginas web.' },
-  { name: 'React', category: 'Frontend', description: 'Biblioteca para construir interfaces com componentes reutilizaveis e estado controlado.' },
-  { name: 'TypeScript', category: 'Linguagem', description: 'Extensao do JavaScript que adiciona tipagem para reduzir erros e melhorar manutencao.' },
-  { name: 'Angular', category: 'Frontend', description: 'Framework completo para criar aplicacoes web estruturadas, escalaveis e padronizadas.' },
-  { name: 'Node.js', category: 'Backend', description: 'Ambiente para executar JavaScript no servidor e criar APIs, servicos e ferramentas.' },
-  { name: 'Python', category: 'Backend', description: 'Linguagem versatil usada em automacoes, APIs, scripts, dados e desenvolvimento backend.' },
-  { name: 'Java', category: 'Backend', description: 'Linguagem robusta muito usada em sistemas corporativos, APIs e aplicacoes backend.' },
-  { name: 'Git e GitHub', category: 'Ferramentas', description: 'Ferramentas para versionar codigo, colaborar em projetos e publicar repositorios.' },
-  { name: 'Docker', category: 'DevOps', description: 'Tecnologia para empacotar aplicacoes em containers e padronizar ambientes de execucao.' },
-  { name: 'Linux', category: 'Sistema operacional', description: 'Sistema muito usado em servidores, desenvolvimento, terminal e administracao de ambientes.' },
+  { name: 'JavaScript', category: 'Linguagem', description: 'Linguagem usada para criar interações, regras no frontend e comportamentos dinâmicos em páginas web.' },
+  { name: 'React', category: 'Frontend', description: 'Biblioteca para construir interfaces com componentes reutilizáveis e estado controlado.' },
+  { name: 'TypeScript', category: 'Linguagem', description: 'Extensão do JavaScript que adiciona tipagem para reduzir erros e melhorar manutenção.' },
+  { name: 'Angular', category: 'Frontend', description: 'Framework completo para criar aplicações web estruturadas, escaláveis e padronizadas.' },
+  { name: 'Node.js', category: 'Backend', description: 'Ambiente para executar JavaScript no servidor e criar APIs, serviços e ferramentas.' },
+  { name: 'Python', category: 'Backend', description: 'Linguagem versátil usada em automações, APIs, scripts, dados e desenvolvimento backend.' },
+  { name: 'Java', category: 'Backend', description: 'Linguagem robusta muito usada em sistemas corporativos, APIs e aplicações backend.' },
+  { name: 'Git e GitHub', category: 'Ferramentas', description: 'Ferramentas para versionar código, colaborar em projetos e publicar repositórios.' },
+  { name: 'Docker', category: 'DevOps', description: 'Tecnologia para empacotar aplicações em containers e padronizar ambientes de execução.' },
+  { name: 'Linux', category: 'Sistema operacional', description: 'Sistema muito usado em servidores, desenvolvimento, terminal e administração de ambientes.' },
   { name: 'SQL', category: 'Banco de dados', description: 'Linguagem para consultar, organizar e manipular dados em bancos relacionais.' },
-  { name: 'Cloud', category: 'Infraestrutura', description: 'Conceitos e servicos para publicar, escalar e manter aplicacoes em ambientes de nuvem.' },
-  { name: 'Testes Gerais', category: 'Qualidade', description: 'Praticas para validar funcionalidades, reduzir regressões e aumentar confianca no codigo.' },
-  { name: 'IA', category: 'Tecnologia', description: 'Uso de inteligencia artificial como apoio para produtividade, automacao e criacao de solucoes.' },
+  { name: 'Cloud', category: 'Infraestrutura', description: 'Conceitos e serviços para publicar, escalar e manter aplicações em ambientes de nuvem.' },
+  { name: 'Testes Gerais', category: 'Qualidade', description: 'Práticas para validar funcionalidades, reduzir regressões e aumentar confiança no código.' },
+  { name: 'IA', category: 'Tecnologia', description: 'Uso de inteligência artificial como apoio para produtividade, automação e criação de soluções.' },
 ]
 
 const skillRows = [
@@ -37,40 +37,37 @@ const projects = [
     demo: 'https://trevisani32.github.io/cadastrador/',
   },
   {
+    title: 'Gerenciador de Tarefas',
+    description: 'Quadro kanban estilo Trello com quadros, colunas, cartões, etiquetas, checklists e drag-and-drop, com autenticação JWT e testes automatizados.',
+    tags: ['React', 'Node.js', 'TypeScript', 'SQLite'],
+  },
+  {
     title: 'Landing Page de Portfólio',
     description: 'Página pessoal criada para apresentar perfil profissional, habilidades e projetos como desenvolvedor full stack.',
     tags: ['React', 'CSS', 'Vite'],
   },
-  {
-    title: 'Sistema Web Full Stack',
-    description: 'Projeto para praticar organização de telas, consumo de dados, regras de negócio e integração entre frontend e backend.',
-    tags: ['Angular', 'Java', 'SQL'],
-  },
-  {
-    title: 'API de Estudos',
-    description: 'API criada para treinar estrutura de rotas, validações, persistência de dados e boas práticas de desenvolvimento backend.',
-    tags: ['Node.js', 'REST', 'Git'],
-  },
 ]
+
+const github = 'https://github.com/trevisani32'
 
 const certificates = [
   {
     title: 'Desenvolvimento Frontend',
     issuer: 'Curso ou plataforma',
     year: '2026',
-    description: 'Estudos focados em HTML, CSS, JavaScript, React e construcao de interfaces responsivas.',
+    description: 'Estudos focados em HTML, CSS, JavaScript, React e construção de interfaces responsivas.',
   },
   {
     title: 'Backend e APIs',
     issuer: 'Curso ou plataforma',
     year: '2026',
-    description: 'Pratica com criacao de APIs, organizacao de regras de negocio, persistencia e integracao com frontend.',
+    description: 'Prática com criação de APIs, organização de regras de negócio, persistência e integração com frontend.',
   },
   {
     title: 'Banco de Dados e SQL',
     issuer: 'Curso ou plataforma',
     year: '2026',
-    description: 'Fundamentos de modelagem, consultas SQL e manipulacao de dados em aplicacoes web.',
+    description: 'Fundamentos de modelagem, consultas SQL e manipulação de dados em aplicações web.',
   },
 ]
 
@@ -238,8 +235,12 @@ function App() {
           </div>
 
           <div className="contact-card">
-            <p>Se você quer conversar sobre uma oportunidade, projeto ou colaboração, envie uma mensagem por e-mail.</p>
-            <a className="btn btn-primary" href="mailto:Trevisygor@hotmail.com">Trevisygor@hotmail.com</a>
+            <p>Se você quer conversar sobre uma oportunidade, projeto ou colaboração, envie uma mensagem por e-mail ou veja meu código no GitHub.</p>
+
+            <div className="contact-actions">
+              <a className="btn btn-primary" href="mailto:Trevisygor@hotmail.com">Trevisygor@hotmail.com</a>
+              <a className="btn btn-secondary" href={github} target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
           </div>
         </section>
       </main>
