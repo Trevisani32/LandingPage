@@ -55,21 +55,21 @@ const github = 'https://github.com/trevisani32'
 const certificates = [
   {
     title: 'Desenvolvimento Frontend',
-    issuer: 'Curso ou plataforma',
-    year: '2026',
-    description: 'Estudos focados em HTML, CSS, JavaScript, React e construção de interfaces responsivas.',
+    issuer: 'CursoemVideo',
+    year: '2025',
+    description: 'Estudos focados em HTML5, CSS3 e JavaScript, com prática na construção de interfaces responsivas.',
   },
   {
     title: 'Backend e APIs',
-    issuer: 'Curso ou plataforma',
-    year: '2026',
-    description: 'Prática com criação de APIs, organização de regras de negócio, persistência e integração com frontend.',
+    issuer: 'Anhanguera',
+    year: 'Cursando',
+    description: 'Conteúdos do curso de Análise e Desenvolvimento de Sistemas: criação de APIs, organização de regras de negócio, persistência e integração com o frontend.',
   },
   {
     title: 'Banco de Dados e SQL',
-    issuer: 'Curso ou plataforma',
-    year: '2026',
-    description: 'Fundamentos de modelagem, consultas SQL e manipulação de dados em aplicações web.',
+    issuer: 'Anhanguera',
+    year: 'Cursando',
+    description: 'Fundamentos de modelagem, consultas SQL e manipulação de dados em aplicações web, dentro do curso de Análise e Desenvolvimento de Sistemas.',
   },
 ]
 
