@@ -44,6 +44,13 @@ const projects = [
     demo: 'https://trevisani32.github.io/cadastrador/',
   },
   {
+    title: 'Flux — Finanças Pessoais',
+    description:
+      'Finanças pessoais que olham para a frente: além de importar extratos OFX e CSV sem duplicar lançamentos e categorizar por regras, o Flux projeta o saldo dos próximos meses somando faturas de cartão, parcelas e contas recorrentes, e compara o gasto de cada categoria com o orçamento do mês.',
+    tags: ['Angular', 'Spring Boot', 'Java', 'PostgreSQL'],
+    repo: 'https://github.com/Trevisani32/flux',
+  },
+  {
     title: 'Gerenciador de Tarefas',
     description:
       'Quadro kanban de time, estilo Trello: cartões com etiquetas, checklists e prazos, drag-and-drop que funciona no toque, calendário, tabela e dashboard. Multiusuário com papéis de dono, editor e leitor, autenticação JWT e testes nas três camadas.',
@@ -228,6 +235,8 @@ function App() {
 
                 {project.demo ? (
                   <a href={project.demo} target="_blank" rel="noopener noreferrer">Ver demonstração</a>
+                ) : project.repo ? (
+                  <a href={project.repo} target="_blank" rel="noopener noreferrer">Ver código no GitHub</a>
                 ) : (
                   <a href="#contato">Conversar sobre este tipo de projeto</a>
                 )}
