@@ -31,6 +31,13 @@ const projects = [
     demo: 'https://trevisani32.github.io/agendador/',
   },
   {
+    title: 'Bifurca — Encurtador com Roteamento',
+    description:
+      'Encurtador em que o link não aponta para um lugar: ele executa um fluxo de decisão montado arrastando blocos num canvas. O visitante é roteado por país, idioma, dispositivo, horário ou teste A/B, e cada clique aparece num mapa em tempo real já com o ramo que o atendeu.',
+    tags: ['Angular', 'Spring Boot', 'Java', 'SSE'],
+    demo: 'https://trevisani32.github.io/bifurca/',
+  },
+  {
     title: 'Cadastrador de Clientes',
     description: 'Sistema full stack de cadastro de clientes com endereços, contatos e vínculos de parentesco, autenticação JWT, busca automática de CEP e testes automatizados (unitários, integração e E2E).',
     tags: ['Angular', 'Spring Boot', 'Java', 'JWT'],
